@@ -3,35 +3,29 @@
 <head>
     <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
 
-    <!-- for animation-mixer-->
-     <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
+    <!-- for animation-mixer: our car doesn't have any yet-->
+    <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
 </head>
 
 <body>
     <a-scene>
+
         <a-assets>
-            <a-asset-item id="drone"
-                          src="buster_drone/scene.gltf"></a-asset-item>
+            <a-asset-item id="car"
+                          src="Aston+Martin+Vantage.gltf"></a-asset-item>
         </a-assets>
 
-        <a-plane position="0 0 -4"
-                 rotation="-90 0 0"
-                 width="10"
-                 height="10"
-                 color="#7BC8A4"></a-plane>
-        <a-sky color="#dadada"></a-sky>
+        <a-entity gltf-model="#car"
+                  position="0 0 0"
+                  rotation="0 120 0"
+                  animation-mixer></a-entity>
 
-        <a-sphere position="2 1.25 -3"
-                  radius="0.5"
-                  color="#FFA500"></a-sphere>
-
-        <a-entity gltf-model="#drone"
-                  position="0 2 -2"
-                  animation-mixer 
-                ></a-entity>
+        <a-entity id="rig"
+                  position="-5 1.6 10">
+            <a-camera id="camera"></a-camera>
+        </a-entity>
 
     </a-scene>
-
 </body>
 
 </html>

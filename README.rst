@@ -1,8 +1,8 @@
 WebXR 3D Troy
 ===============
 
-Our Creative Team knows 3D Models and have exported one (a pair of glasses and
-an Aston Martin Vantage car) as GLTF. Import it into A-Frame.
+Our Creative Team knows 3D Models. Troy has exported an Aston Martin Vantage car)
+as GLTF. Import it into A-Frame.
 
 A-Frame docs include:
 
