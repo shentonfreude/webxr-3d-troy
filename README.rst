@@ -1,8 +1,9 @@
 WebXR 3D Troy
 ===============
 
-Our Creative Team knows 3D Models. Troy has exported an Aston Martin Vantage car)
-as GLTF. Import it into A-Frame.
+Our Creative Team knows 3D Models. 
+Troy has exported an Aston Martin Vantage car as GLTF.
+Import it into A-Frame.
 
 A-Frame docs include:
 
@@ -41,10 +42,10 @@ Host on GitHub Pages::
 1. Create a new repository on GitHub.
 2. Clone the repository to your local machine.
 3. Copy your project files into the cloned repository folder.
-4. Commit and push your changes to GitHub.
+4. Commit and push your changes to GitHub using the ``main`` branch.
 5. Enable GitHub Pages in the repository settings.
 6. Your site will be available at
    `https://<your-username>.github.io/<repository-name>/`.
 
 The site is now available at:
-https://v-studios.github.io/webxr-3dmodel/
+https://v-studios.github.io/webxr-3d-troy/
