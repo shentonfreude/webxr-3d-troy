@@ -1,0 +1,31 @@
+<html>
+
+<head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+
+    <!-- for animation-mixer: our car doesn't have any yet-->
+    <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
+</head>
+
+<body>
+    <a-scene>
+
+        <a-assets>
+            <a-asset-item id="car"
+                          src="Aston+Martin+Vantage.gltf"></a-asset-item>
+        </a-assets>
+
+        <a-entity gltf-model="#car"
+                  position="0 0 0"
+                  rotation="0 120 0"
+                  animation-mixer></a-entity>
+
+        <a-entity id="rig"
+                  position="-5 1.6 10">
+            <a-camera id="camera"></a-camera>
+        </a-entity>
+
+    </a-scene>
+</body>
+
+</html>
